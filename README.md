@@ -162,11 +162,11 @@ IMAGE          CREATED              CREATED BY                                  
 
 **Прогноз до сценарію 3.3.**
 
-> FROM node:22 <br> WORKDIR /app <br> COPY app/package*.json ./ <br> RUN npm install --omit=dev <br> COPY app/ .
+> FROM node:22 <br> WORKDIR /app <br> COPY app/package*.json ./ <br> RUN npm install --omit=dev
 
 **Прогноз до сценарію 3.4.**
 
-> FROM node:22 <br> WORKDIR /app <br> COPY app/ . <br> RUN npm install --omit=dev
+> WORKDIR /app
 
 | № | Кроки з кешу (CACHED) | Кроки виконано | Загальний час, с |
 |---|---|---|---|
